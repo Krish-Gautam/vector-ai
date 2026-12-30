@@ -1,140 +1,134 @@
 <div align="center">
 
+<img src="screenshots/logo.svg" alt="Vector logo" width="72">
+
 # Vector
 
-**Turn ambitious goals into structured, daily-executable roadmaps.**
+**Say the goal. See every day between here and there.**
 
-<img src="https://img.shields.io/badge/Status-Live-success" alt="Status" />
-<img src="https://img.shields.io/badge/Access-Free-blue" alt="Free" />
-<img src="https://img.shields.io/badge/AI-Powered-412991?logo=openai&logoColor=white" alt="AI Powered" />
+Vector is an AI goal planner. Tell it what you want to learn, how long you have and how many hours a day you can give. It builds a roadmap in phases, schedules your daily sessions, and puts you in a small group of people working toward similar goals.
 
-<p><i>Most goal-planning tools tell you <b>what</b> to learn. Vector tells you what to do today — and whether you're actually on pace.</i></p>
+[![Live](https://img.shields.io/badge/Live-vectorai.me-2F4BFF?style=flat-square)](https://vectorai.me)
+![Next.js](https://img.shields.io/badge/Next.js_16-000?style=flat-square&logo=nextdotjs)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Express](https://img.shields.io/badge/Express_5-222?style=flat-square&logo=express)
+![Supabase](https://img.shields.io/badge/Supabase-1F1F1F?style=flat-square&logo=supabase)
 
-<h3><a href="https://vectorai.me">Build Your Roadmap at vectorai.me →</a></h3>
+**[Try it live →](https://vectorai.me)**
 
-<br>
-<img src="./vector_landingPage.png" alt="Vector landing page" width="800">
+<img src="screenshots/landing.png" alt="Vector landing page" width="100%">
+
 </div>
 
----
+> [!NOTE]
+> Vector's source code is private. This repository shows the product and the engineering behind it. The people and data in the screenshots are made up.
 
-## The Problem: Knowing the Goal Isn't the Hard Part
+## Why Vector
 
-"Become a full-stack developer." "Crack DSA." "Get placement-ready in 6 months."
+"Learn DSA in three months" is easy to say. The hard part is knowing what to do today with the two hours you have, and what to do after you miss a few days.
 
-Everyone can *name* the goal. What breaks people is the next question: **what do I actually do today, tomorrow, and the day after — given the two hours I actually have, not the ten I wish I had?**
+Vector turns the goal into a schedule, keeps track of the work you do, and helps you replan when you fall behind.
 
-Most tools stop at a static list of topics and leave you to turn that into a schedule yourself. Vector was built to close that gap: it takes your goal, your current level, and your real available time, and turns it into an execution system —
+## How it works
 
-```
-Goal  →  Personalized Roadmap  →  Phases  →  Daily Tasks  →  Progress
-```
+### 1. Describe your goal
 
-— not a reading list you'll abandon in a week.
+Pick a ready-made goal or write your own, then set your level, time frame, daily hours and rest days.
 
-<p align="center">
-  <img src="./Generated_roadmap.png" alt="Generated roadmap view" width="800">
-</p>
+<img src="screenshots/onboarding.png" alt="Goal form with level, time frame, daily hours and rest days" width="100%">
 
----
+### 2. Get a roadmap that fits your time
 
-## Step 1: Generation That Actually Fits *You*
+The plan is split into phases and tasks, each with a time estimate and difficulty. The total work is sized to the hours you said you have.
 
-Two people with the identical goal of "learn DSA" but different starting points shouldn't get the same plan. Vector's generation engine takes your **goal, current skill level, and available daily time** and produces a roadmap sized to fit — not a generic template with your name on it.
+<img src="screenshots/roadmap.png" alt="Roadmap with five phases and the tasks in the current phase" width="100%">
 
-Every generated roadmap is broken into logical **phases**, and every phase into concrete tasks, so you're never staring at one overwhelming wall of topics:
+### 3. Work through today's plan
 
-```text
-Roadmap
- ├── Phase 1 → Task 1, Task 2, Task 3
- ├── Phase 2 → Task 4, Task 5
- └── Phase 3 → ...
-```
+The dashboard shows today's sessions, the week ahead, your streak and a grade based on your last seven days.
 
----
+<img src="screenshots/dashboard.png" alt="Dashboard with today's sessions, streak, grade and weekly plan" width="100%">
 
-## Step 2: From Plan to Daily Execution
+### 4. Stay accountable
 
-A roadmap you never open again is worthless. Vector converts the plan into **daily tasks**, sized to your available time, and tracks how consistently you're actually showing up — turning "I have a plan" into "I know exactly what to do in the next hour."
+An execution circle is a small group at a similar level with a similar goal. Members share wins and questions, and a leaderboard ranks everyone on the last 28 days, so recent work is what counts.
 
-Scheduling is **timezone-aware**: your "today" is computed from *your* clock, not the server's, so the plan never drifts out of sync with your actual day.
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/execution-circle.png" alt="Execution circle with group stats and a feed"></td>
+    <td width="50%"><img src="screenshots/leaderboard.png" alt="Circle leaderboard with a podium"></td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="./Roadmap_Dashboard.png" alt="Progress dashboard" width="800">
-  <br><em>Execution view — completion, pace, and consistency at a glance</em>
-</p>
+## Features
 
----
+| | |
+|---|---|
+| **Personal roadmaps** | Built from your goal, level, time frame and daily hours |
+| **Focus timer** | A session can be marked done only after its planned time has been worked |
+| **Catch-up plans** | Missed sessions can be moved into a new schedule, with a clear finish date |
+| **Rest days, leaves and pauses** | Planned time off doesn't break a streak or lower a score |
+| **Fair scoring** | Grades compare the work you did with the work you planned, so a one-hour plan and a five-hour plan are judged equally |
+| **Execution circles** | Group feed, member progress, insights and a leaderboard |
+| **Email reminders** | Daily reminders, nudges and weekly reports, each of which can be turned off |
+| **Your data** | Export your data or delete your account from your profile |
+| **Light and dark themes** | On desktop and mobile |
 
-## step 3: Accountability, Built In
-
-Solo goals die quietly. **Execution Circles** match you with other people working toward similar goals, so pace and consistency stop being a private struggle and become something you're actually accountable for.
-
-<p align="center">
-  <img src="./ExecutionCircle.png" alt="Execution Circle accountability view" width="800">
-  <br><em>Execution Circles — shared accountability for shared goals</em>
-</p>
-
----
-
-## Under the Hood: What Makes It Not Fall Over
-
-This is the part most goal-tracker READMEs skip, and it's where most of the actual engineering time went. Treating AI output as trustworthy application data is a good way to ship a broken product.
-
-**🧪 LLM output is guilty until proven innocent.** Every generated roadmap is schema-validated and checked against your available time *before* it's allowed to touch the database. If it's not realistic, it doesn't get persisted.
-
-**🔒 Generation is locked, not racy.** Re-triggering generation mid-request could otherwise create duplicate or conflicting roadmap state — a generation lock stops concurrent attempts from stepping on each other.
-
-**🧩 Multi-stage failures don't leave orphaned data.** Generation runs through goal processing → AI call → validation → persistence → task planning → dashboard state. If it fails halfway, the backend tracks status and cleans up instead of leaving half-built roadmaps behind.
-
-**🔐 Auth doesn't stop at the browser.** Frontend and backend are separate services — every protected API route independently verifies the session token server-side before touching user data.
-
----
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/session-timer.png" alt="Focus timer for one session"></td>
+    <td width="50%"><img src="screenshots/dashboard-dark.png" alt="Dashboard in the dark theme"></td>
+  </tr>
+</table>
 
 ## Architecture
 
 ```mermaid
-flowchart TD
-    U[User] --> FE[Next.js Web App]
-    FE --> API[Express API]
-    API --> SERVICES[Application Services]
-    SERVICES --> DB[(Supabase)]
-    SERVICES --> AI[LLM Providers]
-    SERVICES --> ROADMAP[Roadmap Engine]
-    SERVICES --> DAILY[Daily Task Planner]
-    SERVICES --> CIRCLE[Execution Circles]
+flowchart LR
+    U([User]) --> W[Web app<br/>Next.js]
+    W --> A[API<br/>Express]
+    W --> S[Sign-in<br/>Supabase Auth]
+    A --> R[Roadmap engine]
+    A --> P[Daily planner<br/>and scoring]
+    A --> C[Execution circles]
+    R --> L[LLM]
+    R --> D[(PostgreSQL)]
+    P --> D
+    C --> D
 ```
 
 | Layer | Technology |
 |---|---|
-| Frontend | Next.js, React, TypeScript, Tailwind CSS |
-| Backend | Node.js, Express |
-| Database & Auth | Supabase |
-| AI | OpenAI / Groq |
-| Deployment | Vercel (frontend) · Render (backend) |
+| Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Motion |
+| Backend | Node.js, Express 5, TypeScript, Zod |
+| Data and sign-in | Supabase (PostgreSQL, Auth, Storage) |
+| AI | OpenAI |
+| Hosting | Vercel and Render |
 
----
+## Engineering highlights
 
-## What's Next
+**AI output is checked before it is saved.** Language models are good at ordering topics and poor at making hours add up. Vector validates the structure of each generated plan, then scales its tasks to the user's real time budget.
 
-- Adaptive roadmaps that adjust based on actual performance, not just the initial plan
-- Recovery planning when you fall behind pace
-- Roadmap template reuse to cut redundant AI generation
-- Deeper execution analytics
-- Smarter Execution Circle matching
+```mermaid
+flowchart LR
+    G[Goal] --> T{Template<br/>available?}
+    T -->|Yes| F[Fit to the user's time]
+    T -->|No| M[Generate with AI] --> V[Validate structure] --> F
+    F --> K[Check workload] --> S[Save everything<br/>or nothing]
+```
 
----
+**Common goals can skip the AI call.** When a reusable template matches the goal and level, Vector adapts it to the user's schedule. That is faster and costs less than generating a new plan.
 
-<div align="center">
+**A failed generation leaves nothing half-built.** Only one generation can run per user, and the goal, phases and tasks are saved in a single transaction.
 
-### [Stop planning. Start executing — vectorai.me](https://vectorai.me)
+**Scores are calculated, not counted up.** An early version added points for every finished session, so scores never fell when someone stopped working. Now every grade, rank and streak comes from one set of rules applied to the real work history.
 
-> The source is maintained in a private repository. This public repo exists as a product and engineering showcase.
+**The server owns the clock.** Session time is tracked on the server, so a timer keeps running after the browser closes, and changing the device's clock has no effect.
 
-<br>
+## About
 
-**Krish Gautam** · B.Tech, NIT Kurukshetra
+Vector was founded by **Krish Gautam**, who also develops it, and is built with a [small student team](https://vectorai.me/about) at NIT Kurukshetra.
 
-[LinkedIn](https://www.linkedin.com/in/krish-gautam-4662b7334/) · [GitHub](https://github.com/Krish-Gautam/)
+[Website](https://vectorai.me) · [LinkedIn](https://www.linkedin.com/in/krish-gautam-4662b7334/) · [GitHub](https://github.com/Krish-Gautam)
 
-</div>
+<sub>© 2026 Vector. All rights reserved. The text and images here may not be reused without permission.</sub>
